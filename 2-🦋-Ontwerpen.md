@@ -21,10 +21,10 @@ Bij het bedenken van mijn interactie heb ik een wireflow gemaakt om mijn interac
 
 <img width="736" alt="Scherm­afbeelding 2024-01-16 om 20 33 29" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/7c5722a5-1427-4108-b9b7-11d15ec1367e">
 
+
+
 `State 1`: De zero state. Dit is de pagina wanneer het ingeladen wordt.
 
 `State 2`: De gebruiker op de button 'lees meer' klikt voor meer informatie over de blog. 
 
 `State 3`: Er komt een pop-up met meer info over de blog en recommendations gebaseerd op onderwerp of auteur. 
-
-// FOTO
