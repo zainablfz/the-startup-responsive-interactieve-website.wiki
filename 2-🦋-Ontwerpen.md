@@ -16,7 +16,7 @@ Bij het maken van de medium/large screen heb ik gekozen om ipv de blogs verticaa
 <img width="500" alt="Scherm­afbeelding 2024-01-16 om 12 58 31" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/fe79bb46-61c7-44db-bdbf-2ed375c015e9">
 
 
-# Wireframe / Wireflow
+# Wireflow
 Bij het bedenken van mijn interactie heb ik een wireflow gemaakt om mijn interactie te visualiseren. Wat betreft de interactie voor op mijn website heb ik gekozen om een popup te maken. Hierbij wordt er meer informatie weergegeven over de blog, onder andere wie deze geschreven heeft. Maar er ook recommendations wordt laten zien, die gebaseerd kan zijn op het onderwerp of auteur. Bovendien heb ik ook een breakdown gemaakt om alvast na te denken wat ik nodig ga hebben voor tijdens het coderen. Ik heb de HTML, beetje CSS en de JS opgeschreven. 
 
 <img width="736" alt="Scherm­afbeelding 2024-01-16 om 20 33 29" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/7c5722a5-1427-4108-b9b7-11d15ec1367e">
