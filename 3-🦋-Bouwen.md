@@ -1,6 +1,7 @@
 # Basis
 
-## HTML
+
+## Code Conventies
 
 ## Custom Properties
 
