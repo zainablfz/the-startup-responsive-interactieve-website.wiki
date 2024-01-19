@@ -7,6 +7,19 @@
 
 ## User Tests
 
+### Testplan
+
+**Maak een lijst met taken die je wilt testen**
+
+* De gebruiker heeft een duidelijk overzicht van de blogs en kan naar de blog waarin diegene geïnteresseerd in is. 
+* Na het lezen van een blog, kan de gebruiker zich abonneren op de maandelijkse nieuwsletter. 
+
+**Verander de taken in scenario's **
+
+Je bent als frontend/backend developer en als desktop users geïnteresseerd in bepaalde onderwerpen van het web. Hierbij en komt op de website waar er blogs zijn over verschillende onderwerpen. Je zoekt en klikt op eentje waar je geïnteresseerd in bent. Hierna wil je up-to-date gehouden worden over de nieuwste blogs (over een bepaald onderwerp) en wilt je abonneren op de maandelijkse nieuwsletter 
+
+### Resultaten usertests
+
 
 
 # Toegankelijkheid
