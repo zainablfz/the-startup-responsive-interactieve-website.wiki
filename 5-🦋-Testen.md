@@ -20,11 +20,11 @@ Je bent als frontend/backend developer en als desktop users geïnteresseerd in b
 
 ### Resultaten usertests
 
-Gebruiker 1: Er is een duidelijk overzicht van de blogs en kon de subscribe knop makkelijk vinden om te abonneren op de nieuwsletter. 
+`Gebruiker 1`: Er is een duidelijk overzicht van de blogs en kon de subscribe knop makkelijk vinden om te abonneren op de nieuwsletter. 
 
-Gebruiker 2: De blogs kwamen in een tijdlijn gecombineerd met animatie onder elkaar te staan waardoor je een duidelijk overzicht kreeg.  Je ziet goed de abonneer knop rechts boven in het scherm.
+`Gebruiker 2`: De blogs kwamen in een tijdlijn gecombineerd met animatie onder elkaar te staan waardoor je een duidelijk overzicht kreeg.  Je ziet goed de abonneer knop rechts boven in het scherm.
 
-Gebruiker 3: 
+`Gebruiker 3` (tweedejaars): Ik zag een tijdlijn met cards en informatie erin. Het was eerst niet duidelijk dat het over blogs ging. Misschien dat je erboven iets kan schrijven van 'blogs' of iets dergelijks. De subscribe knop was goed te vinden en de interactie werkt goed. Alleen de submit button werkt nog niet. Hierbij kan je nog een popup maken met dat het gelukt is om aan te melden voor de nieuwsbrief. 
 
 
 # Toegankelijkheid
