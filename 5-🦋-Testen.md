@@ -20,9 +20,9 @@ Je bent als frontend/backend developer en als desktop users geïnteresseerd in b
 
 ### Resultaten usertests
 
-Gebruiker 1: De blogs kwamen in een tijdlijn gecombineerd met animatie onder elkaar te staan waardoor je een duidelijk overzicht kreeg.  Je ziet goed de abonneer knop rechts boven in het scherm.
+Gebruiker 1: Er is een duidelijk overzicht van de blogs en kon de subscribe knop makkelijk vinden om te abonneren op de nieuwsletter. 
 
-Gebruiker 2: 
+Gebruiker 2: De blogs kwamen in een tijdlijn gecombineerd met animatie onder elkaar te staan waardoor je een duidelijk overzicht kreeg.  Je ziet goed de abonneer knop rechts boven in het scherm.
 
 Gebruiker 3: 
 
