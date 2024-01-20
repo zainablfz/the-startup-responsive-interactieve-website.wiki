@@ -99,6 +99,58 @@ h1 {
 
 ## Media Queries
 
+## Blog Timeline
+
+Voor de timeline heb ik gekozen om alleen 1 breakpoint/media query toe te passen. Dit komt omdat het op mobiele versie een verticale lijst is en bij de breakpoint veranderd naar een timeline zigzaggend van elkaar. Dit is dus hetzelfde voor tablet (medium) en laptop (large).
+
+``` CSS
+
+@media screen and (min-width: 565px) {
+  .timeline {
+    margin: 100px auto;
+  }
+
+  .timeline::after {
+    left: 50%;
+  }
+
+  .container {
+    width: 50%;
+    padding: 10px 50px;
+  }
+
+  .text-box {
+    font-size: 15px;
+  }
+
+  .right-container {
+    left: 50%;
+  }
+
+  .left-container img {
+    left: -10px;
+    right: -20px;
+  }
+
+  .right-container img {
+    left: -20px;
+  }
+
+  .left-container-arrow {
+    border-left: 15px solid var(--tertiaryColor);
+    right: -15px;
+  }
+
+  .right-container-arrow {
+    border-right: 15px solid var(--tertiaryColor);
+    border-left: 0;
+    left: -15px;
+  }
+}
+
+```
+
+
 
 
 # Interactie JavaScript
