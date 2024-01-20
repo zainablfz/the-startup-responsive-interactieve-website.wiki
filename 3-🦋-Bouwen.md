@@ -97,7 +97,7 @@ h1 {
 
 ## Font 
 
-## Media Queries
+# Media Queries
 
 ## Blog Timeline
 
