@@ -177,7 +177,6 @@ Voor de interactie op mijn pagina heb ik gekozen om een popup/modal te maken. Hi
 <p align="center">
 <img width="1000" alt="Scherm­afbeelding 2024-01-20 om 18 56 22" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/1d899476-49c7-4d61-aace-b6fe1c162daf">
 </p>
-
 <p align="center">
 <img width="1000" alt="Scherm­afbeelding 2024-01-20 om 18 57 58" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/5f922419-14c6-4d7a-a01a-409a9f136f31">
 </p>
