@@ -330,7 +330,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 ```
 
-## Feedback & Feedforward
+## Feedback & Feedforward | Progressive Disclosure
 
 
 
