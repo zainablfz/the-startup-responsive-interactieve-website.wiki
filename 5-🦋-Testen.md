@@ -1,5 +1,9 @@
 # Code/Design Review | 12-01-2024
 
+Vandaag heb ik met Seijno, Anna-Kyra en Lemuel van team GRRR gezeten om naar elkaars code & design te kijken. We hebben elkaar tips en tops gegeven aan de hand van issues en deze heb ik dan ook verwerkt. Wat betreft de issues was dit allemaal voor mijn code, behalve 1 issue die ging over het kleurcontrast van het logo en achtergrond. Bovendien heb ik ook de feedback die ik heb ontvangen van Joost via Portflow geschreven in een issue en deze verwerkt. 
+
+|[Klik hier voor de issues](https://github.com/zainablfz/the-startup-responsive-interactieve-website/issues?q=is%3Aissue+is%3Aclosed/)|
+|---|
 
 
 
