@@ -16,7 +16,7 @@
 
 **Verander de taken in scenario's**
 
-Je bent als frontend/backend developer en als desktop users geïnteresseerd in bepaalde onderwerpen van het web. Hierbij kom je op de website waar er blogs zijn over verschillende onderwerpen. Je zoekt en klikt op eentje waar je geïnteresseerd in bent. Hierna wil je up-to-date gehouden worden over de nieuwste blogs (over een bepaald onderwerp) en wilt je abonneren op de maandelijkse nieuwsletter 
+Je bent als frontend/backend developer en/of als desktop user geïnteresseerd in bepaalde onderwerpen van het web. Je zou hier graag meer over willen lezen en up-to-date gehouden worden wanneer er een nieuwe blog geplaatst wordt.
 
 ### Resultaten usertests
 
