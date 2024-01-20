@@ -171,3 +171,164 @@ Ik heb voor de modal wel 2 breakpoints te gebruiken, waarbij de modal een versch
 
 
 # Interactie JavaScript
+
+Voor de interactie op mijn pagina heb ik gekozen om een popup/modal te maken. Hierbij was mijn initiële idee om een 'Lees meer' button te maken bij elke blog en hierbij meer informatie te geven en ook aanbevelingen te geven voor hetzelfde onderwerp of iets dergelijks. Tijdens het bouwen van deze interactie realiseerde ik mij dat dit eigenlijk een overbodige stap is en een klik meer om de volledige blog te lezen. Uiteindelijk heb ik besloten om een 'Subscribe' knop te maken. Hierbij kan je dan een nieuwsletter of een reminder kregen wanneer er een nieuwe blog is geplaatst (1x per maand). Het ziet er uit als volgt: 
+
+<p align="center">
+<img width="1000" alt="Scherm­afbeelding 2024-01-20 om 18 56 22" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/1d899476-49c7-4d61-aace-b6fe1c162daf">
+</p>
+
+<p align="center">
+<img width="1000" alt="Scherm­afbeelding 2024-01-20 om 18 57 58" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/5f922419-14c6-4d7a-a01a-409a9f136f31">
+</p>
+
+***
+
+Zo ziet het eruit in code:
+
+## HTML
+
+``` HTML
+
+<section class="popup">
+        <article class="modal hidden">
+          <div class="flex">
+            <img src="assets/grrr.png" width="50px" height="50px" alt="user" />
+            <button class="btn-close">⨉</button>
+          </div>
+          <div>
+            <h3>Enjoyed the read?</h3>
+            <p>
+              Join our monthly newsletter for helpful tips and tricks and where
+              we share our thoughts and experiments.
+            </p>
+          </div>
+
+          <input type="email" id="email" placeholder="zainablfz@gmail.com" />
+          <button class="btn">Submit</button>
+        </article>
+      </section>
+      <div class="overlay hidden"></div>
+```
+
+## CSS
+
+``` CSS
+.popup {
+  display: flex;
+  justify-content: center;
+}
+
+.modal {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.4rem;
+  width: 350px;
+  padding: 1.3rem;
+  min-height: 250px;
+  position: absolute;
+  top: 20%;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  z-index: 2;
+}
+
+.modal .flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.modal input {
+  padding: 0.7rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 0.9em;
+}
+
+.modal p {
+  font-size: 0.9rem;
+  color: #777;
+  margin: 0.4rem 0 0.2rem;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.8rem 1.4rem;
+  font-weight: 700;
+  background-color: black;
+  color: white;
+  border-radius: 6.25rem;
+  text-align: center;
+  font-size: 1em;
+  cursor: pointer;
+}
+
+.btn-open {
+  bottom: 150px;
+  background-color: var(--tertiaryColor);
+  color: var(--black);
+}
+
+.btn-close {
+  transform: translate(10px, -20px);
+  padding: 0.5rem 0.7rem;
+  background: #eee;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(3px);
+  z-index: 1;
+}
+
+.hidden {
+  display: none;
+}
+
+```
+
+## JavaScript
+
+``` JS
+
+document.addEventListener('DOMContentLoaded', function () {
+  const modal = document.querySelector(".modal");
+  const overlay = document.querySelector(".overlay");
+  const closeModalBtn = document.querySelector(".btn-close");
+
+  const openModal = function () {
+    modal.classList.remove("hidden");
+    overlay.classList.remove("hidden");
+  };
+
+  const closeModal = function () {
+    modal.classList.add("hidden");
+    overlay.classList.add("hidden");
+  };
+
+  closeModalBtn.addEventListener("click", closeModal);
+
+   overlay.addEventListener("click", closeModal);
+
+  const openModalBtns = document.querySelectorAll(".btn-open");
+  openModalBtns.forEach(function (btn) {
+    btn.addEventListener("click", openModal);
+  });
+});
+
+```
+
+
