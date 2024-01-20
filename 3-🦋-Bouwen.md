@@ -150,6 +150,23 @@ Voor de timeline heb ik gekozen om alleen 1 breakpoint/media query toe te passen
 
 ```
 
+## Modal
+
+Ik heb voor de modal wel 2 breakpoints te gebruiken, waarbij de modal een verschillende grootte krijgt bij de verschillende schermen. 
+
+``` CSS
+@media screen and (min-width: 890px) {
+  .modal {
+    width: 550px;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .modal {
+    width: 650px;
+  }
+}
+```
 
 
 
