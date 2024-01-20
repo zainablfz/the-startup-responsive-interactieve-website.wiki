@@ -20,6 +20,8 @@ Je bent als frontend/backend developer en/of als desktop user geïnteresseerd in
 
 ### Resultaten usertests
 
+Ik heb ervoor gekozen om usertests te doen met 2 klasgenoten en 1 tweedejaars, zodat ik hier het maximale uit kan halen om zoveel mogelijk feedback te krijgen om mijn website te verbeteren.
+
 `Gebruiker 1`: Er is een duidelijk overzicht van de blogs en kon de subscribe knop makkelijk vinden om te abonneren op de nieuwsletter. 
 
 `Gebruiker 2`: De blogs kwamen in een tijdlijn gecombineerd met animatie onder elkaar te staan waardoor je een duidelijk overzicht kreeg.  Je ziet goed de abonneer knop rechts boven in het scherm.
