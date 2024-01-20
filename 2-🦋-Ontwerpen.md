@@ -28,3 +28,5 @@ Bij het bedenken van mijn interactie heb ik een wireflow gemaakt om mijn interac
 `State 2`: De gebruiker op de button 'lees meer' klikt voor meer informatie over de blog. 
 
 `State 3`: Er komt een pop-up met meer info over de blog en recommendations gebaseerd op onderwerp of auteur. 
+
+# Wireflow | V2
