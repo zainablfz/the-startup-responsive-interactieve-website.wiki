@@ -341,7 +341,14 @@ Bij de code review (19/01) heb ik een paar issues ingeschoten gekregen over mijn
 
 **#11 HTML Validator: bad value for width & height**
 
-Dit is een issue die best snel te verwerken is. Ik moest simpelweg alleen de de 'px' weghalen, omdat daar niet hoort. Het gaat om de volgende regel code: 
+Uit de HTML Validator is het volgende eruit gekomen, namelijk dat deze waarde hier niet goed is: 
+
+
+<img width="800" alt="Scherm­afbeelding 2024-01-22 om 11 40 04" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/2378d5e2-387f-45d1-b9e8-6b9ecacf00a8">
+
+
+
+Dit is een issue die best snel te verwerken is. Ik moest simpelweg alleen de de 'px' weghalen, omdat het daar niet hoort. Dit gaat om de image die ik heb gebruikt in de modal om het kleiner te maken. Het gaat om de volgende regel code: 
 
 ``` HTML
 <img src="assets/grrr.png" width="50px" height="50px" alt="logo" />
