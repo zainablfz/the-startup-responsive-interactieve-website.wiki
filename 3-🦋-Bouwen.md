@@ -534,3 +534,6 @@ Uit de HTML Validator is er ook uitgekomen dat er geen headings in de sections z
 
 * https://www.a11yproject.com/posts/how-to-hide-content/
 * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/section#using_a_section_without_a_heading
+
+
+Tijdens de user test is er ook uitgekomen dat het onduidelijk was dat het om blogs ging. Hierdoor heb ik een `h1` gemaakt met de zin die al op de originele website stond. 
