@@ -336,8 +336,163 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 # Feedback (issues) verwerken
+## Code/design review (12/01)
+Bij de eerst code & design review van deze sprint heb ik een aantal issues ingeschoten gekregen van medestudenten en een docent. Deze heb ik verwerkt in mijn code en een geclosed met een comment. 
 
-Bij de code review (19/01) heb ik een paar issues ingeschoten gekregen over mijn HTML code. Na deze review ben ik aan de slag gegaan met dit te verwerken in mijn code. 
+**#10 Divs vervangen door waardevollere elementen**
+
+Als feedback van Joost heb ik op mijn HTML en `@media query` code als feedback gekregen dat ik een prima eerste opzet heb. Echter zijn er een aantal verbeterpunten, namelijk: 
+
+* Divs vervangen door waardevollere elementen
+* Alle content in HTML
+* Voor mobile first strategie niet nodig om een media query voor mobiel toe te voegen.
+
+Zo zag mijn code er eerst uit:
+``` HTML
+ <div class="row">
+        <div class="opties-col">
+          <h2>How to import big spreadsheet</h2>
+          <p>
+            Tips for importing big spreadsheets into a MySQL database
+          </p>
+        </div>
+        <div class="opties-col">
+          <h2>Embracing accessibility as a team effort</h2>
+          <p>
+            Let's shift to the left.
+          </p>
+        </div>
+        <div class="opties-col">
+          <h2>Using new pseudo-class selectors in 2023</h2>
+          <p>
+            Some thoughts on the :is() :has() and :where() pseudo-class selectors.
+          </p>
+        </div>
+      </div>
+```
+
+``` CSS
+@media (min-width: 375px) {
+  .row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .opties-col {
+    flex-basis: 100%;
+    margin-bottom: 1em;
+  }
+}
+
+```
+
+
+Ik heb hierna mijn code veranderd en de feedback verwerkt, ik heb dit zo aangepakt:
+
+* Divs vervangen door waardevollere elementen:
+``` HTML
+<section class="timeline">
+        <article class="container left-container">
+          <img src="assets/logo 2.png" />
+          <div class="text-box">
+            <h2>Titel blog</h2>
+            <small> 14 maart 2023</small>
+            <p>
+              Kleine beschrijving blog hallo dit is tekst om het even te vullen
+              en ik weet niet wat ik moet typen maar zo kan ik het ook vullen
+              hihi oke nu even wat meer want wil de volgende regel hebben en
+              zien oke doei
+            </p>
+            <span class="left-container-arrow"></span>
+          </div>
+        </article>
+
+        <article class="container right-container">
+          <img src="assets/logo 2.png" />
+          <div class="text-box">
+            <h2>Titel blog</h2>
+            <small> 14 maart 2023</small>
+            <p>
+              Kleine beschrijving blog hallo dit is tekst om het even te vullen
+              en ik weet niet wat ik moet typen maar zo kan ik het ook vullen
+              hihi oke nu even wat meer want wil de volgende regel hebben en
+              zien oke doei
+            </p>
+            <span class="right-container-arrow"></span>
+          </div>
+        </article>
+```
+
+* Voor mobile first strategie niet nodig om een media query voor mobiel toe te voegen.
+
+Voor de timeline:
+
+``` CSS
+
+@media screen and (min-width: 565px) {
+  .timeline {
+    margin: 100px auto;
+  }
+
+  .timeline::after {
+    left: 50%;
+  }
+
+  .container {
+    width: 50%;
+    padding: 10px 50px;
+  }
+
+  .text-box {
+    font-size: 15px;
+  }
+
+  .right-container {
+    left: 50%;
+  }
+
+  .left-container img {
+    left: -10px;
+    right: -20px;
+  }
+
+  .right-container img {
+    left: -20px;
+  }
+
+  .left-container-arrow {
+    border-left: 15px solid var(--tertiaryColor);
+    right: -15px;
+  }
+
+  .right-container-arrow {
+    border-right: 15px solid var(--tertiaryColor);
+    border-left: 0;
+    left: -15px;
+  }
+}
+```
+
+Voor de modal:
+
+``` CSS
+@media screen and (min-width: 890px) {
+  .modal {
+    width: 550px;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .modal {
+    width: 650px;
+  }
+}
+```
+
+
+## Code review (19/01)
+
+Bij de code review heb ik een aantal issues ingeschoten gekregen over mijn HTML code. Na deze review ben ik aan de slag gegaan met dit te verwerken in mijn code. 
 
 **#11 HTML Validator: bad value for width & height**
 
