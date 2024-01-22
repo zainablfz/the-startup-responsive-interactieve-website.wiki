@@ -528,7 +528,7 @@ Na het verwerken is dit het uiteindelijke resultaat:
 
 ***
 
-**#12 HTML Validator: Section heft geen heading**
+**#12 HTML Validator: Section heeft geen heading**
 
 Uit de HTML Validator is er ook uitgekomen dat er geen headings in de sections zijn. Hier had Joost ook nog een opmerking over en dat er geen `h1` is in mijn website. Deze moet ik nog even toevoegen. Hij had mij ook vermeld dat je een heading wel in je HTML wil zetten, maar zich niet tonen (aan de gebruikers die kunnen zien). Hiervoor heeft hij mij deze bron gegeven en heb deze ook gebruikt bij het implementeren van de headings bij de section. Ook heb ik bij de issue gekregen een bron gekregen die ik eventueel kan gebruiken. 
 
