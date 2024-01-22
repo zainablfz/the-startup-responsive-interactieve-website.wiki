@@ -539,3 +539,6 @@ Uit de HTML Validator is er ook uitgekomen dat er geen headings in de sections z
 Tijdens de user test is er ook uitgekomen dat het onduidelijk was dat het om blogs ging. Hierdoor heb ik een `h1` gemaakt met de zin die al op de originele website stond. 
 
 `Gebruiker 3 (tweedejaars)`: Ik zag een tijdlijn met cards en informatie erin. Het was eerst niet duidelijk dat het over blogs ging. Misschien dat je erboven iets kan schrijven van 'blogs' of iets dergelijks. De subscribe knop was goed te vinden en de interactie werkt goed. Alleen de submit button werkt nog niet. Hierbij kan je nog een popup maken met dat het gelukt is om aan te melden voor de nieuwsbrief.
+
+**Verwerking van feedback**
+
