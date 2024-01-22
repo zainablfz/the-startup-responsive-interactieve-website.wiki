@@ -425,7 +425,7 @@ Ik heb hierna mijn code veranderd en de feedback verwerkt, ik heb dit zo aangepa
 
 * Voor mobile first strategie niet nodig om een media query voor mobiel toe te voegen.
 
-Voor de timeline:
+### **Voor de timeline**:
 
 ``` CSS
 
@@ -473,7 +473,9 @@ Voor de timeline:
 }
 ```
 
-Voor de modal:
+***
+
+### **Voor de modal:**
 
 ``` CSS
 @media screen and (min-width: 890px) {
