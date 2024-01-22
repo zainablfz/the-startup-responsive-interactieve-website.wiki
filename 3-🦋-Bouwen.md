@@ -354,3 +354,9 @@ Ik heb dit verwijderd en vervolgens een commit gedaan, waar ik heb gerefereerd n
 <img width="800" alt="Scherm­afbeelding 2024-01-22 om 11 30 28" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/206e874f-bc2a-46bf-9a07-60eb0b0692c3">
 </p>
 
+**Eindresultaat**
+
+Na het verwerken is dit het uiteindelijke resultaat:
+```
+<img src="assets/grrr.png" width="50" height="50" alt="logo" />
+```
