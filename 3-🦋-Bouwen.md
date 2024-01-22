@@ -337,7 +337,20 @@ document.addEventListener('DOMContentLoaded', function () {
 
 # Feedback (issues) verwerken
 
+Bij de code review (19/01) heb ik een paar issues ingeschoten gekregen over mijn HTML code. Na deze review ben ik aan de slag gegaan met dit te verwerken in mijn code. 
 
+**#11 HTML Validator: bad value for width & height**
 
+Dit is een issue die best snel te verwerken is. Ik moest simpelweg alleen de de 'px' weghalen, omdat daar niet hoort. Het gaat om de volgende regel code: 
 
+``` HTML
+<img src="assets/grrr.png" width="50px" height="50px" alt="logo" />
+
+```
+
+Ik heb dit verwijderd en vervolgens een commit gedaan, waar ik heb gerefereerd naar de issue. 
+
+<p align="center">
+<img width="800" alt="Scherm­afbeelding 2024-01-22 om 11 30 28" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/206e874f-bc2a-46bf-9a07-60eb0b0692c3">
+</p>
 
