@@ -389,7 +389,8 @@ Zo zag mijn code er eerst uit:
 
 Ik heb hierna mijn code veranderd en de feedback verwerkt, ik heb dit zo aangepakt:
 
-* Divs vervangen door waardevollere elementen:
+### Divs vervangen door waardevollere elementen:
+
 ``` HTML
 <section class="timeline">
         <article class="container left-container">
@@ -423,9 +424,9 @@ Ik heb hierna mijn code veranderd en de feedback verwerkt, ik heb dit zo aangepa
         </article>
 ```
 
-* Voor mobile first strategie niet nodig om een media query voor mobiel toe te voegen.
+### Voor mobile first strategie niet nodig om een media query voor mobiel toe te voegen.
 
-### **Voor de timeline**:
+ **Voor de timeline**:
 
 ``` CSS
 
