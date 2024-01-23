@@ -49,4 +49,12 @@ Ik heb ervoor gekozen om usertests te doen met 2 klasgenoten en 1 tweedejaars, z
 
 Ik heb een Lighthouse test uitgevoerd voor mobiele versie en desktop versie. Dit waren de resultaten:
 
+**Mobiele versie**
+<img width="391" alt="Scherm­afbeelding 2024-01-23 om 23 23 32" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/fa03470e-10a2-4cdb-b2eb-f9c4a00d494f">
+
+**Desktop versie**
+<img width="392" alt="Scherm­afbeelding 2024-01-23 om 23 24 29" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/838c708a-eb74-4bbb-b008-0a6d792bbb17">
+
+Ze hebben allebei score 100 gehaald op de Lighthouse test! 🎉
+
 
