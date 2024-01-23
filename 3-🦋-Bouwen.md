@@ -575,7 +575,7 @@ Ik heb dit verwijderd en vervolgens een commit gedaan, waar ik heb gerefereerd n
 <img width="800" alt="Scherm­afbeelding 2024-01-22 om 11 30 28" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/206e874f-bc2a-46bf-9a07-60eb0b0692c3">
 </p>
 
-**Eindresultaat**
+**Verwerking van de feedback**
 
 Na het verwerken is dit het uiteindelijke resultaat:
 ```
@@ -586,6 +586,10 @@ Na het verwerken is dit het uiteindelijke resultaat:
 
 **#12 HTML Validator: Section heeft geen heading**
 
+
+<img width="800" alt="Scherm­afbeelding 2024-01-23 om 23 04 28" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/1f4810fa-78a4-454f-9f4a-1f941c055172">
+
+
 Uit de HTML Validator is er ook uitgekomen dat er geen headings in de sections zijn. Hier had Joost ook nog een opmerking over en dat er geen `h1` is in mijn website. Deze moet ik nog even toevoegen. Hij had mij ook vermeld dat je een heading wel in je HTML wil zetten, maar zich niet tonen (aan de gebruikers die kunnen zien). Hiervoor heeft hij mij deze bron gegeven en heb deze ook gebruikt bij het implementeren van de headings bij de section. Ook heb ik bij de issue gekregen een bron gekregen die ik eventueel kan gebruiken. 
 
 * https://www.a11yproject.com/posts/how-to-hide-content/
@@ -595,6 +599,12 @@ Uit de HTML Validator is er ook uitgekomen dat er geen headings in de sections z
 Tijdens de user test is er ook uitgekomen dat het onduidelijk was dat het om blogs ging. Hierdoor heb ik een `h1` gemaakt met de zin die al op de originele website stond. 
 
 `Gebruiker 3 (tweedejaars)`: Ik zag een tijdlijn met cards en informatie erin. Het was eerst niet duidelijk dat het over blogs ging. Misschien dat je erboven iets kan schrijven van 'blogs' of iets dergelijks. De subscribe knop was goed te vinden en de interactie werkt goed. Alleen de submit button werkt nog niet. Hierbij kan je nog een popup maken met dat het gelukt is om aan te melden voor de nieuwsbrief.
+
+Ik heb dit toegevoegd en vervolgens een commit gedaan, waar ik heb gerefereerd naar de issue.
+
+<p align="center">
+<img width="800" alt="Scherm­afbeelding 2024-01-23 om 23 06 15" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/1c05696d-d1a0-4ef9-877f-adb7ae500430">
+</p>
 
 **Verwerking van feedback**
 
