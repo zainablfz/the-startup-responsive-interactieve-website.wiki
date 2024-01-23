@@ -598,3 +598,46 @@ Tijdens de user test is er ook uitgekomen dat het onduidelijk was dat het om blo
 
 **Verwerking van feedback**
 
+Ik heb een `h1` toegevoegd:
+
+``` HTML
+     <h1>
+        Hi! We're GRRR, a creative digital agency based in Amsterdam. Welcome to
+        our tech blog.
+      </h1>
+```
+
+Bovendien heb ik in de section een h2 toegevoegd, maar dit niet laten tonen voor mensen die kunnen zien. Dit betekent dat dit wel voor de screenreader voorgelezen wordt (a11y project). 
+
+Dit heb ik zo gedaan:
+
+HTML 
+
+``` HTML
+<h2 class="visually-hidden">Timeline</h2>
+```
+
+CSS
+
+``` CSS 
+
+.visually-hidden {
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+```
+
+Ik heb opgezocht wat sommige properties betekenen, aangezien ik niet bekend ben met een aantal, uitleg hiervan: 
+
+**clip: rect(0 0 0 0)**; Deze regel stelt in feite de clip-afmetingen van een element in op een rechthoek met nul breedte en nul hoogte. Dit betekent dat het hele element wordt 'uitgeknipt' en niet wordt weergegeven op de pagina. Het equivalent van deze regel zonder de clip-path-regel zou zijn om het element te verbergen.
+
+**clip-path: inset(50%)**; Deze regel stelt de uitsparing (clip-path) van het element in als een rechthoekige vorm met 50% inset op alle zijden. Met andere woorden, het maakt een rechthoek die het element in het midden van elk zijvlak met 50% van de grootte van het element plaatst. Het effect hiervan is dat het element wordt getoond als een perfect vierkant dat in het midden van het oorspronkelijke element wordt geplaatst, omdat het 50% van de breedte en 50% van de hoogte afsnijdt.
+
+**white-space: nowrap**; wordt gebruikt om aan te geven dat de witruimte binnen een element niet moet worden afgebroken (geen regeleinden toegestaan). Met andere woorden, de tekst of inhoud binnen het element moet op dezelfde regel blijven en niet naar een nieuwe regel gaan, zelfs als de beschikbare breedte van het element niet voldoende is.
+
+
