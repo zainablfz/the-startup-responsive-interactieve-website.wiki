@@ -45,5 +45,8 @@ Ik heb ervoor gekozen om usertests te doen met 2 klasgenoten en 1 tweedejaars, z
 
 # Toegankelijkheid
 
+## Lighthouse 
+
+Ik heb een Lighthouse test uitgevoerd voor mobiele versie en desktop versie. Dit waren de resultaten:
 
 
