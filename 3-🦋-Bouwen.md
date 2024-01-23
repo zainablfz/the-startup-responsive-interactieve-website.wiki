@@ -632,6 +632,8 @@ CSS
 }
 ```
 
+***
+
 Ik heb opgezocht wat sommige properties betekenen, aangezien ik niet bekend ben met een aantal, uitleg hiervan: 
 
 **clip: rect(0 0 0 0)**; Deze regel stelt in feite de clip-afmetingen van een element in op een rechthoek met nul breedte en nul hoogte. Dit betekent dat het hele element wordt 'uitgeknipt' en niet wordt weergegeven op de pagina. Het equivalent van deze regel zonder de clip-path-regel zou zijn om het element te verbergen.
