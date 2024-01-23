@@ -492,6 +492,10 @@ Ik heb hierna mijn code veranderd en de feedback verwerkt, ik heb dit zo aangepa
 }
 ```
 
+###  Nette HTML code schrijven | Refactoring
+
+Ik heb 2 issues ingeschoten gekregen over de netheid van mijn HTML code. Dit zijn issues #1 en #4. 
+
 
 ## Code review (19/01)
 
