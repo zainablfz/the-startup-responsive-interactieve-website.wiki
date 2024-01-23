@@ -492,9 +492,61 @@ Ik heb hierna mijn code veranderd en de feedback verwerkt, ik heb dit zo aangepa
 }
 ```
 
+***
+
 ###  Nette HTML code schrijven | Refactoring
 
-Ik heb 2 issues ingeschoten gekregen over de netheid van mijn HTML code. Dit zijn issues #1 en #4. 
+Ik heb 2 issues ingeschoten gekregen over de netheid van mijn HTML code. 
+
+
+### Issue #1 van Seijno
+
+
+<p align="center">
+<img width="600" alt="Scherm­afbeelding 2024-01-23 om 16 47 36" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/4d07639a-216a-4f01-ad0c-071720bd2659">
+</p>
+
+
+### Issue #4 van Lemuel
+
+<p align="center">
+<img width="600" alt="Scherm­afbeelding 2024-01-23 om 16 49 54" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/240a0376-1675-4437-9bcb-71abfab57042">
+
+Ik heb mijn code overzichtelijker gemaakt door elke article te scheiden van elkaar om zo het overzicht te behouden. 
+
+``` HTML
+
+<section class="timeline">
+        <article class="container left-container">
+          <img src="assets/logo 2.png" />
+          <div class="text-box">
+            <h2>Titel blog</h2>
+            <small> 14 maart 2023</small>
+            <p>
+              Kleine beschrijving blog hallo dit is tekst om het even te vullen
+              en ik weet niet wat ik moet typen maar zo kan ik het ook vullen
+              hihi oke nu even wat meer want wil de volgende regel hebben en
+              zien oke doei
+            </p>
+            <span class="left-container-arrow"></span>
+          </div>
+        </article>
+
+        <article class="container right-container">
+          <img src="assets/logo 2.png" />
+          <div class="text-box">
+            <h2>Titel blog</h2>
+            <small> 14 maart 2023</small>
+            <p>
+              Kleine beschrijving blog hallo dit is tekst om het even te vullen
+              en ik weet niet wat ik moet typen maar zo kan ik het ook vullen
+              hihi oke nu even wat meer want wil de volgende regel hebben en
+              zien oke doei
+            </p>
+            <span class="right-container-arrow"></span>
+          </div>
+        </article>
+```
 
 
 ## Code review (19/01)
