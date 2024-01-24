@@ -11,12 +11,6 @@ Uiteindelijk hebben wij hierna een debriefing gestuurd naar de opdrachtgever om 
 <img width="500" alt="Scherm­afbeelding 2024-01-10 om 10 46 26" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/d1935701-83f8-42c5-b12a-6e67403cf0dc">
 
 
-# Huisstijl
-
-Ik heb de kleuren op een rijtje gezet om een duidelijk overzicht te hebben van wat ze gebruiken op de website. 
-
-<img width="300" alt="Scherm­afbeelding 2024-01-24 om 11 47 36" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/cd2d9282-0a86-4cfa-acaa-632da923caf2">
-
 
 # DOD
 
