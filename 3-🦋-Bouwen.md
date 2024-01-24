@@ -571,9 +571,7 @@ Dit is een issue die best snel te verwerken is. Ik moest simpelweg alleen de de 
 
 Ik heb dit verwijderd en vervolgens een commit gedaan, waar ik heb gerefereerd naar de issue. 
 
-<p align="center">
-<img width="800" alt="Scherm­afbeelding 2024-01-22 om 11 30 28" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/206e874f-bc2a-46bf-9a07-60eb0b0692c3">
-</p>
+https://github.com/zainablfz/the-startup-responsive-interactieve-website/commit/467d644ef2c2491af60e93804b8c7d586745a100
 
 **Verwerking van de feedback**
 
@@ -602,9 +600,8 @@ Tijdens de user test is er ook uitgekomen dat het onduidelijk was dat het om blo
 
 Ik heb dit toegevoegd en vervolgens een commit gedaan, waar ik heb gerefereerd naar de issue.
 
-<p align="center">
-<img width="800" alt="Scherm­afbeelding 2024-01-23 om 23 06 15" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/1c05696d-d1a0-4ef9-877f-adb7ae500430">
-</p>
+* https://github.com/zainablfz/the-startup-responsive-interactieve-website/commit/3cb1447a1258462cb7f72184ec7a0bf0408aebd4
+* https://github.com/zainablfz/the-startup-responsive-interactieve-website/commit/007f5c588dd9056b2f24ddb976c56f2c41a8d085
 
 **Verwerking van feedback**
 
