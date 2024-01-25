@@ -9,6 +9,15 @@ Vandaag heb ik met Seijno, Anna-Kyra en Lemuel van team GRRR gezeten om naar elk
 
 # Code/Design Review | 19-01-2024
 
+**Feedback**:
+
+* Section heeft geen heading
+* Bad value for width & height
+* Feedback Joost: Ontbreekt nog H1 heading en niet elke section/article element heeft een eigen heading. 
+* Feedback Joost: Je kan ook het `<modal>` element gebruiken! Ipv het article.modal
+
+
+
 ## User Tests
 
 ### Testplan
@@ -21,15 +30,6 @@ Vandaag heb ik met Seijno, Anna-Kyra en Lemuel van team GRRR gezeten om naar elk
 **Verander de taken in scenario's**
 
 Je bent als frontend/backend developer en/of als desktop user geïnteresseerd in bepaalde onderwerpen van het web. Je zou hier graag meer over willen lezen en up-to-date gehouden worden wanneer er een nieuwe blog geplaatst wordt.
-
-## Code review
-
-**Feedback**:
-
-* Section heeft geen heading
-* Bad value for width & height
-* Feedback Joost: Ontbreekt nog H1 heading en niet elke section/article element heeft een eigen heading. 
-* Feedback Joost: Je kan ook het `<modal>` element gebruiken! Ipv het article.modal
 
 
 ### Resultaten usertests
