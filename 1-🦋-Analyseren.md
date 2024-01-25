@@ -14,6 +14,7 @@ Uiteindelijk hebben wij hierna een debriefing gestuurd naar de opdrachtgever om 
 
 Ik heb de kleuren van de websites verzameld en onder elkaar gezet, voor het overzicht en om te kijken wat zij gebruiken.
 
+<img width="300" alt="Scherm­afbeelding 2024-01-24 om 11 47 36" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/c52b7891-bd25-4fe1-bad6-23edf7711644"> 
 
 
 # DOD
