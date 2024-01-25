@@ -110,6 +110,14 @@ Ik heb gebruik gemaakt van 2 breakpoints voor de `@media query`. Dit zijn:
 
 **&**
 
+``` CSS 
+
+@media screen and (min-width: 890px) 
+
+``` 
+
+**&**
+
 ``` CSS
 
 @media screen and (min-width: 1200px)
