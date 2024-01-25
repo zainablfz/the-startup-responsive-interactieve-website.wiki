@@ -16,6 +16,8 @@ Vandaag heb ik met Seijno, Anna-Kyra en Lemuel van team GRRR gezeten om naar elk
 * Feedback Joost: Ontbreekt nog H1 heading en niet elke section/article element heeft een eigen heading. 
 * Feedback Joost: Je kan ook het `<modal>` element gebruiken! Ipv het article.modal
 
+[Bekijk hier hoe ik deze feedback heb verwerkt in mijn code!](https://github.com/zainablfz/the-startup-responsive-interactieve-website/wiki/3-%F0%9F%A6%8B-Bouwen#code-review-1901)
+
 
 
 ## User Tests
