@@ -99,9 +99,25 @@ h1 {
 
 # Media Queries
 
+Ik heb gebruik gemaakt van 2 breakpoints voor de `@media query`. Dit zijn:
+
+``` CSS 
+
+@media screen and (min-width: 565px)
+
+```
+
+**&**
+
+``` CSS
+
+@media screen and (min-width: 1200px)
+
+```
+
 ## Blog Timeline
 
-Voor de timeline heb ik gekozen om alleen 1 breakpoint/media query toe te passen. Dit komt omdat het op mobiele versie een verticale lijst is en bij de breakpoint veranderd naar een timeline zigzaggend van elkaar. Dit is dus hetzelfde voor tablet (medium) en laptop (large).
+Voor de timeline heb ik gekozen om alleen 1 breakpoint toe te passen. Dit komt omdat het op mobiele versie een verticale lijst is en bij de breakpoint veranderd naar een timeline zigzaggend van elkaar. Dit is dus hetzelfde voor tablet (medium) en laptop (large). Zo ziet het eruit in code:
 
 ``` CSS
 
@@ -152,7 +168,7 @@ Voor de timeline heb ik gekozen om alleen 1 breakpoint/media query toe te passen
 
 ## Modal
 
-Ik heb voor de modal wel 2 breakpoints te gebruiken, waarbij de modal een verschillende grootte krijgt bij de verschillende schermen. 
+Ik heb voor de modal wel de 2 breakpoints gebruikt, waarbij de modal een verschillende grootte krijgt bij de verschillende schermen. 
 
 ``` CSS
 @media screen and (min-width: 890px) {
@@ -168,6 +184,17 @@ Ik heb voor de modal wel 2 breakpoints te gebruiken, waarbij de modal een versch
 }
 ```
 
+Tot slot heb ik voor de `h1` ook een `media query` gebruikt, om de font-size groter te maken:
+
+``` CSS
+
+@media screen and (min-width: 1200px) {
+  h1 {
+    font-size: 35px;
+  }
+}
+
+```
 
 
 # Interactie JavaScript
