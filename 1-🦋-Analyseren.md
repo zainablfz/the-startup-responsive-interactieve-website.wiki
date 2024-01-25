@@ -10,6 +10,10 @@ Uiteindelijk hebben wij hierna een debriefing gestuurd naar de opdrachtgever om 
 
 <img width="500" alt="Scherm­afbeelding 2024-01-10 om 10 46 26" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/d1935701-83f8-42c5-b12a-6e67403cf0dc">
 
+# Huisstijl
+
+Ik heb de kleuren van de websites verzameld en onder elkaar gezet, voor het overzicht en om te kijken wat zij gebruiken.
+
 
 
 # DOD
