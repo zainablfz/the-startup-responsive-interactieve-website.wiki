@@ -332,9 +332,18 @@ document.addEventListener('DOMContentLoaded', function () {
 
 ## Feedback & Feedforward | Progressive Disclosure
 
-Ik heb voor mijn interactie een aantal principes toegepast. Namelijk feedback, feedforward en progressive disclosure. Dit heb ik gedaan door in de input type email required te zetten, zodat de gebruiker een geldige e-mail moet zetten om op submit te drukken. 
+Ik heb voor mijn interactie een aantal principes toegepast. Namelijk feedback, feedforward en progressive disclosure. Dit heb ik gedaan door in de input type email required te zetten, zodat de gebruiker een geldige e-mail moet zetten om op submit te drukken. Hier krijgt de input field een rode omlijning zodat de gebruiker te weten krijgt dat dit incorrect is. 
 
 <img width="600" alt="Scherm­afbeelding 2024-01-24 om 21 12 52" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/e6cba602-e82e-4f37-8536-ee3b253f1673">
+
+***
+
+Wanneer er wel een geldige e-mail is ingevoerd, komt er een andere modal tevoorschijn met dat het je e-mail bevestigd is en met succes bent aangemeld voor de maandelijkse nieuwsbrief.
+
+
+
+<img width="600" alt="Scherm­afbeelding 2024-01-25 om 16 56 27" src="https://github.com/zainablfz/the-startup-responsive-interactieve-website/assets/144009548/038a5dd5-5c86-43e9-b6b1-ac316036dc58">
+
 
 
 # Feedback (issues) verwerken
