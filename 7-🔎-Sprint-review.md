@@ -12,6 +12,7 @@ Op donderdag 29 januari hebben wij een sprint review gehad met Martijn Nieuwenhu
 
 * Overzichtelijke code! 
 * Goed idee met de subscribe interactie.
+* De animated background leidt niet af van de blogs, dat is goed!
 
 Achteraf heeft Martijn verteld dat hij nog naar onze github repo gaat kijken en iedereen apart nog feedback geeft, dus ik verwacht nog een mail.
 
