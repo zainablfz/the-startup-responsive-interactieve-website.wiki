@@ -184,6 +184,8 @@ Ik heb voor de modal wel de 2 breakpoints gebruikt, waarbij de modal een verschi
 }
 ```
 
+## H1
+
 Tot slot heb ik voor de `h1` ook een `media query` gebruikt, om de font-size groter te maken:
 
 ``` CSS
@@ -327,6 +329,8 @@ Zo ziet het eruit in code:
 ```
 
 ## JavaScript
+
+Ik heb gebruik gemaakt van het 3 stappenplan van JavaScript om een modal te voorschijn te laten komen wanneer je op de 'subscribe' button klikt. 
 
 ``` JS
 
