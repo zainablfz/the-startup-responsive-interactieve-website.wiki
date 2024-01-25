@@ -100,7 +100,7 @@ h1 {
 
 Ik ben begonnen met de nav bar en de timeline section voor mobiele versie. Hierbij heb ik ook de styling ervoor gedaan. Daarna ben ik met breakpoints verder gaan werken naar grotere schermen. Hieronder staat er meer informatie:
 
-Ik heb gebruik gemaakt van 2 breakpoints voor de `@media query`. Dit zijn:
+Ik heb gebruik gemaakt van 3 breakpoints voor de `@media query`. Dit zijn:
 
 ``` CSS 
 
