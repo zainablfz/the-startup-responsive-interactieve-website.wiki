@@ -1,9 +1,5 @@
 Na het analyseren van de opdracht en alle informatie verzameld te hebben voor het maken van dit project, ben ik begonnen met het ontwerpen. Ik ben hier begonnen met het schetsen van een aantal ideeën. Vervolgens heb ik een ervan uitgekozen en deze verder uitgewerkt. Dit heb ik gedaan door een responsive design schets te maken met daarbij een breakdown. Daarna ben ik mij gaan focussen op het maken van een wireframe en een wireflow om mijn interactie weer te geven. 
 
-# Ideeschetsen
-
-// FOTO
-
 # Responsive Design + Breakdown schetsen
 
 Bij het maken van mijn schetsen ben ik begonnen met de mobile versie. Hierbij heb ik nagedacht hoe ik deze timeline het best kan laten weergeven op een klein scherm. Ik heb ervoor gekozen om de blog cards onder elkaar te zetten en de lijn ernaast, zodat je nog steeds het idee hebt van de timeline en het niet alleen een verticale lijst is. Daarna ben ik na gaan denken over de HTML opzet en hoe ik dit kan maken met CSS. 
@@ -29,4 +25,4 @@ Bij het bedenken van mijn interactie heb ik een wireflow gemaakt om mijn interac
 
 `State 3`: Er komt een pop-up met meer info over de blog en recommendations gebaseerd op onderwerp of auteur. 
 
-# Wireflow | V2
+
